@@ -27,6 +27,9 @@ const LEGAL_LINKS = [
   { href: "/artifusion-privacy", label: "Artifusion Privacy" },
   { href: "/artifusion-terms", label: "Artifusion Terms" },
   { href: "/artifusion-support", label: "Artifusion Support" },
+  { href: "/ironlog-privacy", label: "Ironlog Privacy" },
+  { href: "/ironlog-terms", label: "Ironlog Terms" },
+  { href: "/ironlog-support", label: "Ironlog Support" },
 ];
 
 const containerVariants = {
