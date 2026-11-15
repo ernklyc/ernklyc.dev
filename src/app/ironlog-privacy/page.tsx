@@ -35,7 +35,7 @@ const tr: LegalLang = {
         "Bulut yedeği/senkronizasyon (hesap bağlıysa): antrenman verileriniz Google Firebase Firestore üzerindeki size ait alana yansıtılır.",
         "Sosyal özellikler (isteğe bağlı): takma ad, avatar ve liderlik tablosu için aylık hacim, bölge rekorları, şınav rekoru; topluluklarda gönderdiğiniz mesajlar, anketler, tepkiler ve şikayetler. Bunlar diğer kullanıcılar tarafından görülebilir.",
         "Bildirim verileri: topluluk bildirimleri için Firebase Cloud Messaging tarafından üretilen cihaz bildirim anahtarı (yalnızca hesaplı kullanıcılar için hesabınıza bağlı saklanır, çıkış yapınca silinir).",
-        "Abonelik (Ironlog Plus, açıldığında): ödeme bilgileriniz bize ulaşmaz, Apple/Google tarafından işlenir. Sunucumuz satın alımı mağazadan doğrular ve hesabınıza bağlı bir abonelik durumu (aktif mi, bitiş tarihi, ürün) ile aynı aboneliğin birden çok hesapta kullanılmasını önlemek için aboneliğin şifrelenmemiş olmayan kısaltılmış bir tanımlayıcısını ve hesap kimliğinizi saklar. Hesabınızı sildiğinizde abonelik durumu silinir.",
+        "Abonelik (Ironlog Plus, açıldığında): ödeme bilgileriniz bize ulaşmaz, Apple/Google tarafından işlenir. Sunucumuz satın alımı mağazadan doğrular ve hesabınıza bağlı bir abonelik durumu (aktif mi, bitiş tarihi, ürün) ile aynı aboneliğin birden çok hesapta kullanılmasını önlemek için aboneliğin kısaltılmış bir tanımlayıcısını ve hesap kimliğinizi saklar. Hesabınızı sildiğinizde abonelik durumu silinir.",
         "Teknik veriler: uygulama sürümü ve uzaktan yapılandırma değerleri (Firebase Remote Config). Reklam kimliği toplanmaz, reklam gösterilmez, kullanıcı takibi yapılmaz.",
       ],
     },
