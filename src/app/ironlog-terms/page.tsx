@@ -58,7 +58,10 @@ const tr: LegalLang = {
     },
     {
       title: "7. Fiyat",
-      body: ["Ironlog şu anda ücretsizdir. Gelecekte isteğe bağlı bağış gibi ödeme seçenekleri eklenirse bu koşullar güncellenir; mevcut özellikler zorunlu olarak ücretli hale getirilmez."],
+      body: [
+        "Antrenman kaydı, istatistikler, koç, widget'lar ve bulut yedek ücretsizdir ve ücretsiz kalacaktır. İsteğe bağlı bir bağış (bahşiş) satın alabilirsiniz; karşılığında hiçbir özellik açılmaz.",
+        "Sunucu maliyeti olan sosyal özellikler (topluluklar ve grup sohbeti, liderlik tabloları, topluluk bildirimleri) \"Ironlog Plus\" adlı otomatik yenilenen aboneliğe bağlanabilir. Bu abonelik açıldığında fiyat ve dönem satın alma ekranında gösterilir. Ödeme satın alma onayında Apple ID veya Google Play hesabınızdan alınır; abonelik, dönem bitiminden en az 24 saat önce mağaza ayarlarınızdan iptal edilmedikçe otomatik yenilenir. Yönetim ve iptal Apple / Google abonelik ayarlarından yapılır; iade talepleri ilgili mağazaya yapılır. Abonelik sona ererse yalnızca bu sosyal özellikler kapanır; verileriniz ve yedeğiniz korunur.",
+      ],
     },
     {
       title: "8. Sorumluluğun sınırı",
@@ -132,7 +135,10 @@ const en: LegalLang = {
     },
     {
       title: "7. Price",
-      body: ["Ironlog is currently free. If optional payments such as tips are added later, these terms will be updated; existing features will not be made mandatory paid."],
+      body: [
+        "Workout logging, statistics, the coach, widgets and cloud backup are free and will stay free. You can optionally buy a tip; nothing is unlocked in return.",
+        "The social features that cost money to run (communities and group chat, leaderboards, community notifications) may be tied to an auto-renewing subscription called \"Ironlog Plus\". When it is enabled, the price and period are shown on the purchase screen. Payment is charged to your Apple ID or Google Play account at confirmation; the subscription renews automatically unless cancelled at least 24 hours before the period ends in your store subscription settings. Manage or cancel it in the Apple / Google subscription settings; refund requests go to the respective store. If the subscription ends, only these social features close; your data and backup are kept.",
+      ],
     },
     {
       title: "8. Limitation of liability",

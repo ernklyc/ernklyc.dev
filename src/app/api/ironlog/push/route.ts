@@ -1,5 +1,6 @@
 import { NextResponse } from "next/server";
 import { ironlogAuth, ironlogDb, ironlogMessaging } from "@/lib/ironlogAdmin";
+import { entitlementActive } from "@/lib/ironlogPlus";
 import {
   buildContent,
   createRateLimiter,
@@ -41,6 +42,13 @@ export async function POST(request: Request) {
 
   try {
     const db = ironlogDb();
+    // Once Plus is enforced, only subscribers can trigger community pushes.
+    if (process.env.IRONLOG_PLUS_ENFORCED === "true") {
+      const ent = await db.collection("entitlements").doc(uid).get();
+      if (!entitlementActive(ent.data() as { active?: boolean; expiresAtMs?: number } | undefined, Date.now())) {
+        return reply(402, { error: "plus_required" });
+      }
+    }
     const commRef = db.collection("communities").doc(req.communityId);
     const comm = await commRef.get();
     if (!comm.exists) return reply(404, { error: "not_found" });
