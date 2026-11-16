@@ -1,0 +1,5 @@
+{
+  "src": "src",
+  "quick": ["npx tsc --noEmit", "npx vitest run --reporter=dot"],
+  "devirEsigi": 6
+}
