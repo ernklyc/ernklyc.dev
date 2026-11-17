@@ -19,7 +19,7 @@ export default function ArtifusionPrivacyPage() {
             <h1 className="text-4xl font-bold mb-4 text-transparent bg-clip-text bg-gradient-to-r from-white via-[#A9B7C4] to-white">
               ARTIFUSION PRIVACY POLICY
             </h1>
-            <p className="text-gray-400 text-sm">Last Updated: May 18, 2026</p>
+            <p className="text-gray-400 text-sm">Last Updated: November 17, 2026</p>
           </div>
 
           <div className="prose prose-invert max-w-none space-y-6">
@@ -51,7 +51,8 @@ export default function ArtifusionPrivacyPage() {
               <ul className="list-disc list-inside space-y-2 text-gray-300 ml-4">
                 <li>Device model and operating system version</li>
                 <li>Application version</li>
-                <li>Anonymous identifiers used to manage your subscription status</li>
+                <li>Anonymous identifiers used to manage your subscription status and coin balance</li>
+                <li>An anonymous user ID created by Firebase Authentication (no sign-in or personal details required) and a random device identifier, used to apply coin balances, free-offer and daily-usage limits and to prevent abuse</li>
               </ul>
 
               <h3 className="text-xl font-semibold mb-2 text-gray-100 mt-6">2.3. Usage Data</h3>
@@ -63,7 +64,7 @@ export default function ArtifusionPrivacyPage() {
 
               <h3 className="text-xl font-semibold mb-2 text-gray-100 mt-6">2.4. Subscription Information</h3>
               <ul className="list-disc list-inside space-y-2 text-gray-300 ml-4">
-                <li>Subscription status and history (via RevenueCat)</li>
+                <li>Subscription status, coin balance and purchase history (via RevenueCat)</li>
                 <li>Purchase transactions (processed through the Apple App Store)</li>
               </ul>
             </section>
@@ -72,10 +73,10 @@ export default function ArtifusionPrivacyPage() {
             <section className="mb-8">
               <h2 className="text-2xl font-semibold mb-4 text-white">3. HOW WE PROCESS YOUR PHOTOS</h2>
               <ul className="list-disc list-inside space-y-2 text-gray-300 ml-4">
-                <li>When you choose a photo, it is transmitted securely to our AI processing provider (Replicate) to generate your stylized artwork.</li>
+                <li>When you choose a photo, it is transmitted securely to our server (Google Cloud Functions), which forwards it to our AI processing provider (Replicate) to generate your stylized artwork. Our server does not store your photo.</li>
                 <li>Your photos are used solely to produce the artwork you request. We do not use your photos to train AI models.</li>
                 <li>Generated artworks and your creation history are stored locally on your device, not on our servers.</li>
-                <li>Artifusion does not require you to create an account and does not maintain a server-side profile of you.</li>
+                <li>Artifusion does not require you to create an account. Our servers keep only anonymous technical records needed to apply limits and prevent abuse: an anonymous ID, request timestamps, daily usage counters, a temporary link to your latest result (used to recover a result that failed to download), and free-offer or promo-code redemption records. These records are not linked to your name or email address.</li>
                 <li>Photo library access is requested only to let you pick a photo to transform and to save your creations back to your library.</li>
               </ul>
             </section>
@@ -135,7 +136,7 @@ export default function ArtifusionPrivacyPage() {
               <h3 className="text-xl font-semibold mb-2 text-gray-100 mt-6">6.1. Third-Party Service Providers</h3>
               <ul className="list-disc list-inside space-y-2 text-gray-300 ml-4">
                 <li>Replicate: AI image processing to generate your artworks</li>
-                <li>Google Firebase: analytics and remote configuration</li>
+                <li>Google Firebase: analytics, remote configuration, anonymous authentication, app attestation, and the cloud functions and database that process creation requests</li>
                 <li>RevenueCat: subscription management</li>
                 <li>Apple App Store: purchase transactions</li>
               </ul>
