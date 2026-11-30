@@ -19,7 +19,7 @@ export default function ArtifusionPrivacyPage() {
             <h1 className="text-4xl font-bold mb-4 text-transparent bg-clip-text bg-gradient-to-r from-white via-[#A9B7C4] to-white">
               ARTIFUSION PRIVACY POLICY
             </h1>
-            <p className="text-gray-400 text-sm">Last Updated: November 17, 2026</p>
+            <p className="text-gray-400 text-sm">Last Updated: December 1, 2026</p>
           </div>
 
           <div className="prose prose-invert max-w-none space-y-6">
@@ -44,6 +44,7 @@ export default function ArtifusionPrivacyPage() {
                 <li>Photos you select from your device to transform</li>
                 <li>AI-generated artworks created from your photos</li>
                 <li>Favorite artworks and saved creations</li>
+                <li>Artwork requests you choose to send us: the artwork name and, optionally, the artist name and a short note, together with your anonymous user ID, app language and the time of the request</li>
                 <li>Your in-app preferences and settings</li>
               </ul>
 
@@ -77,6 +78,7 @@ export default function ArtifusionPrivacyPage() {
                 <li>Your photos are used solely to produce the artwork you request. We do not use your photos to train AI models.</li>
                 <li>Generated artworks and your creation history are stored locally on your device, not on our servers.</li>
                 <li>Artifusion does not require you to create an account. Our servers keep only anonymous technical records needed to apply limits and prevent abuse: an anonymous ID, request timestamps, daily usage counters, a temporary link to your latest result (used to recover a result that failed to download), and free-offer or promo-code redemption records. These records are not linked to your name or email address.</li>
+                <li>If you send an artwork request, the text you typed is stored in our database so we can decide which artworks to add. Please do not include personal information in it. You can ask us to delete your requests by email.</li>
                 <li>Photo library access is requested only to let you pick a photo to transform and to save your creations back to your library.</li>
               </ul>
             </section>
