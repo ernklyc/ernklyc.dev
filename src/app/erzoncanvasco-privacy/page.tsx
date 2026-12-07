@@ -6,7 +6,7 @@ import GlassCard from "@/components/ui/GlassCard";
 export const metadata: Metadata = {
   title: "Erzon Pin Publisher - Privacy Policy | Eren KALAYCI",
   description: "Privacy policy of Erzon Pin Publisher, a personal Pinterest publishing tool of Erzon Canvas Co.",
-  alternates: { canonical: "/erzon-privacy" },
+  alternates: { canonical: "/erzoncanvasco-privacy" },
 };
 
 const SECTIONS = [

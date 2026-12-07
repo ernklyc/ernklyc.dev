@@ -87,7 +87,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
       priority: 0.5,
     },
     {
-      url: `${baseUrl}/erzon-privacy`,
+      url: `${baseUrl}/erzoncanvasco-privacy`,
       lastModified: new Date(),
       changeFrequency: 'yearly',
       priority: 0.5,
