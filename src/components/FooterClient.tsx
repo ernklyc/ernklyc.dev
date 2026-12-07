@@ -30,6 +30,7 @@ const LEGAL_LINKS = [
   { href: "/ironlog-privacy", label: "Ironlog Privacy" },
   { href: "/ironlog-terms", label: "Ironlog Terms" },
   { href: "/ironlog-support", label: "Ironlog Support" },
+  { href: "/erzon-privacy", label: "Erzon Pin Publisher Privacy" },
 ];
 
 const containerVariants = {
