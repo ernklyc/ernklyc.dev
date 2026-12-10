@@ -4,7 +4,7 @@ Son güncelleme: **2026-12-10**. Yeni oturum buradan başlar.
 Bu dosya **anlık durumdur**, geçmiş tutmaz: biten iş "Şu anki hâli"ne kısa bir cümle olur ya da silinir. Gerekçeler `MEMORY.md`'de.
 
 ## Şu anki hâli
-Doğrulandı **2026-11-17**: `typecheck`, `lint`, `test` (9 dosya, 78 test), `build`, `flutter analyze`, `flutter test` yeşil; CI son koşu yeşil. 2026-12-10: yerel `main` origin ile birleştirildi; eski yerel hal `yedek-12-10` dalında.
+Doğrulandı **2026-11-17**: `typecheck`, `lint`, `test` (9 dosya, 78 test), `build`, `flutter analyze`, `flutter test` yeşil; CI **çalışmıyor** (aşağıda). 2026-12-10: yerel `main` origin ile birleştirildi; eski yerel hal `yedek-12-10` dalında.
 - **Portfolyo/blog/admin:** `src/app/page.tsx`, `src/app/blog`, `src/app/admin`, `src/lib/{blog,adminPosts,siteContent,adminSiteContent}.ts`. Giriş yalnızca Google (e-posta/şifre kaldırıldı).
 - **Öne çıkan projeler:** `src/data/featuredProjects.ts` (şu an KLYC-Box); metinler `src/data/translations.ts` (tr/en).
 - **Gizlilik/şartlar sayfaları:** `/erzoncanvasco-privacy` (Pinterest pin aracı, 2026-12-07), `artifusion-privacy`/`artifusion-terms` (coin modeli, artwork istek verisi).
@@ -26,6 +26,7 @@ Doğrulandı **2026-11-17**: `typecheck`, `lint`, `test` (9 dosya, 78 test), `bu
 - **Hata izleme:** mobil için Firebase Crashlytics, web için Sentry (ikisi ücretsiz; hesap gerekir).
 
 ## Yarım kalan / bilinen sorunlar
+- **GitHub Actions kapalı:** hesap fatura sorunu nedeniyle kilitli ("account is locked due to a billing issue"), 2026-11-30'dan beri her koşu başlamadan kırmızı. Kod hatası değil; kullanıcı GitHub → Settings → Billing'den çözer. O zamana kadar push öncesi testler yerelde koşulur.
 - **Doğrulanmadı:** gerçek cihazda sahip oturumuyla arşiv dışı önizleme (rehber/bölüm puanları) — telefon kilitliydi (2026-09-24). Yeni güvenlik başlıklarının Google ile admin girişini bozmadığı kullanıcıyla teyit edilmedi (başlıklarda yalnızca `frame-ancestors`/`object-src`/`base-uri`/`form-action` var, `script-src` yok).
 - **Denenmedi:** iOS (bu makinede); Lighthouse (Chrome yok, PageSpeed kotası dolmuştu).
 - **Bilinen ödünleşim:** `apiUsage` kuralı herkese sayacı +1 artırma izni verir (veri bozulmaz, gösterge şişirilebilir). Kalıcı çözüm servis hesabı.
