@@ -20,3 +20,4 @@ Kod ne yaptığını zaten söyler; burada **neden** ve **vazgeçilenler** durur
 - 2026-11-15 (git kaydı; neden yazılı değil): Ironlog'un push (FCM) ve abonelik doğrulama uçları bu repoya eklendi; push için `firebase-admin` geri geldi (2026-09-24'te kullanılmadığı için çıkarılmıştı). Sonuç: `npm audit --omit=dev` yeniden 8 orta açık gösteriyor (`uuid`), düzeltme `firebase-admin@14` major sürüm.
 - 2026-11-17: Claude çalışma düzeni kuruldu (CLAUDE.md, docs/DURUM.md, MEMORY.md, beceriler, ajanlar, kancalar).
 - 2026-12-07: `/erzoncanvasco-privacy` eklendi (footer + sitemap); neden: Erzon Canvas Co.nun kişisel Pinterest pin aracı için API başvurusunda gizlilik linki gerekiyor.
+- 2026-12-10 (kullanıcı): öne çıkan projelere KLYC-Pulse, KLYC Konsol ve Hytale Türkçe Çeviri eklendi; siteleri olmadığından birincil bağlantı GitHub `releases/latest` (sürümlü dosya adları kırılmasın), bölüm alt metni "her birinin sitesi var" demiyor.
