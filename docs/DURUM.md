@@ -1,12 +1,13 @@
 # DURUM: nerede kaldık, sırada ne var
 
-Son güncelleme: **2026-11-17**. Yeni oturum buradan başlar.
+Son güncelleme: **2026-12-10**. Yeni oturum buradan başlar.
 Bu dosya **anlık durumdur**, geçmiş tutmaz: biten iş "Şu anki hâli"ne kısa bir cümle olur ya da silinir. Gerekçeler `MEMORY.md`'de.
 
 ## Şu anki hâli
-Doğrulandı **2026-11-17**: `typecheck`, `lint`, `test` (9 dosya, 78 test), `build`, `flutter analyze`, `flutter test` yeşil; CI son koşu yeşil; `main` = `origin/main` (`b8a2b9f`), çalışma ağacı temiz.
+Doğrulandı **2026-11-17**: `typecheck`, `lint`, `test` (9 dosya, 78 test), `build`, `flutter analyze`, `flutter test` yeşil; CI son koşu yeşil. 2026-12-10: yerel `main` origin ile birleştirildi; eski yerel hal `yedek-12-10` dalında.
 - **Portfolyo/blog/admin:** `src/app/page.tsx`, `src/app/blog`, `src/app/admin`, `src/lib/{blog,adminPosts,siteContent,adminSiteContent}.ts`. Giriş yalnızca Google (e-posta/şifre kaldırıldı).
 - **Öne çıkan projeler:** `src/data/featuredProjects.ts` (şu an KLYC-Box); metinler `src/data/translations.ts` (tr/en).
+- **Gizlilik/şartlar sayfaları:** `/erzoncanvasco-privacy` (Pinterest pin aracı, 2026-12-07), `artifusion-privacy`/`artifusion-terms` (coin modeli, artwork istek verisi).
 - **Film arşivi web:** `/movies` (herkese açık, `isPublic`), `/admin/movies` (ekle, kaldır, CSV içe aktar, API kota kartı); `src/features/movies/`.
 - **Film arşivi mobil (MoTLog):** `mobile/lib`. Web ile aynı detay yapısı (aç/kapa Bölüm puanları ve Detay arşivi), aramadan detaya girip "Ekle", ebeveyn rehberi, kota ekranı. Android arm64 release ≈19 MB (**ÖLÇÜLDÜ 2026-09-24**).
 - **Sunucu tarafı (`src/features/movies/server`):** erişim kısıtı (`archive-access.ts`), IMDb bölüm puanları (build'de gömülü 43 dizi/1.386 bölüm + arşiv dışı canlı hesap, tazelik dizinin durumuna bağlı), ebeveyn rehberi (DoesTheDogDie, 30 gün önbellek), notların Türkçe çevirisi (MyMemory), kota sayacı (Firestore `apiUsage/{YYYY-AA}`).
