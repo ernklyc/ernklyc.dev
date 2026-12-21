@@ -78,4 +78,5 @@ Her adım sonunda test ve build yeşil.
 - 2026-09-24: Hover'a bağlı (`opacity-0 group-hover`) silme butonu telefonda hiç görünmedi → dokunmatikte kritik eylem hover'a bağlanmaz.
 - 2026-09-24: `FORCE_BAKE=1` sonrası `generated/episode-ratings.json` doldu → commit'e girmesin, stub'a döndür.
 - 2026-11-17: `secret-guard` kancası **komut metnini** tarar; commit mesajında ya da komutta `.env` + boşluk geçince engeller → mesajda "ortam dosyası" yaz, `.env.local`'a hiç dokunma.
+- 2026-12-21: `firebase-admin` 14 → `jwks-rsa` 4 (ESM-only `jose`) Vercel'de `ERR_REQUIRE_ESM` verip Ironlog uçlarını 500'e düşürdü; testler yakalamadı → `jwks-rsa` 3.2.2'ye sabit (`overrides`). Bağımlılık yükseltince push sonrası `/api/ironlog/*` uçlarına istek at (401/405 beklenir, 500 değil) ve `get_runtime_logs`'a bak.
 - Genel: zsh'de `?` içeren URL'yi tırnakla; macOS'ta `sed -i` ve `timeout` yok (python ya da `perl -i` kullan).

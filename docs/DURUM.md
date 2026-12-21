@@ -16,7 +16,7 @@ Web doğrulandı **2026-12-10**: `typecheck`, `lint`, `test` (9 dosya, 78 test),
 - **CI:** `.github/workflows/ci.yml` (web typecheck/lint/test/`npm audit --audit-level=high`, mobil analyze/test).
 
 ## Sırada (öncelik sırası **önerimdir**, kullanıcı onaylamadı)
-1. **`firebase-admin` açığını kapat:** `npm audit --omit=dev` 8 orta açık gösteriyor (hepsi `firebase-admin@13` → `uuid`); düzeltme `firebase-admin@14.5.1` (major). Ironlog push ve doğrulama uçlarını kullandığı için güncellemeden sonra `tests/ironlog-*.test.ts` + gerçek bir push/verify denemesi şart. Önce `npx -y npm@10 ci --dry-run`.
+1. ~~`firebase-admin` açığı~~ **kapandı 2026-12-21** (`npm audit` 0; `jwks-rsa` 3.2.2'ye sabit, `overrides`). Ironlog'u gerçek push/verify ile denemek hâlâ yapılmadı. Eski not: `npm audit --omit=dev` 8 orta açık gösteriyor (hepsi `firebase-admin@13` → `uuid`); düzeltme `firebase-admin@14.5.1` (major). Ironlog push ve doğrulama uçlarını kullandığı için güncellemeden sonra `tests/ironlog-*.test.ts` + gerçek bir push/verify denemesi şart. Önce `npx -y npm@10 ci --dry-run`.
 2. **`.env.example`'ı tamamla:** kodda kullanılan ama dosyada olmayan: `IRONLOG_FIREBASE_SERVICE_ACCOUNT`, `IRONLOG_PLAY_SERVICE_ACCOUNT`, `IRONLOG_PLUS_ENFORCED`, `APPLE_IAP_ISSUER_ID`, `APPLE_IAP_KEY_ID`, `APPLE_IAP_PRIVATE_KEY`, `IMDB_DATASET_TIMEOUT_MS` (isteğe bağlı). Değer yazma, yalnızca ad + açıklama.
 3. **README'yi güncelle:** teknoloji tablosu "Next.js 15" diyor, kurulu sürüm 16.4.6; `mobile/README.md` Flutter şablonu. Ironlog uçları README'de yok.
 
